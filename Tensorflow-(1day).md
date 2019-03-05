@@ -43,6 +43,6 @@ x_vals = np.random.rand(2,2)
 sess.run(y, feed_dict={x: x_vals})
 ~~~
 
-
+출처 : Tensorflow Machine Learning Cookbook.
 
 
