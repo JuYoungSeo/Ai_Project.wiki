@@ -19,5 +19,5 @@ H(P)=H(x)=−∑P(x)logP(x)
 
 
 
-출처 : Terry TaeWoong Um youtube channel, https://datascienceschool.net/view-notebook/d3ecf5cc7027441c8509c0cae7fea088/
+출처 : Terry TaeWoong Um youtube channel, https://datascienceschool.net/view-notebook/d3ecf5cc7027441c8509c0cae7fea088/, https://www.youtube.com/watch?v=2Rd4AqmLjfU
 
